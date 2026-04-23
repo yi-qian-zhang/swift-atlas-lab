@@ -2,85 +2,70 @@ schema: hugoblox/author/v1
 slug: me
 is_owner: true
 name:
-  display: Dr. Alex Johnson
-  given: Alex
-  family: Johnson
-  alternate: ''  # Example: 王伟
-  pronunciation: ''  # Example: Wáng Wěi
+  display: Yiqian Zhang
+  given: Yiqian
+  family: Zhang
+  alternate: '张逸谦'
+  pronunciation: ''
   pronouns: he/him
-postnominals:
-  - PhD
-  - MIEEE
+postnominals: []
 status:
   icon: "☕️"
-role: Senior AI Research Scientist
+role: M.S. Student in ECE @ Georgia Tech | Research Assistant @ SIAT, CAS
 bio: |
-  Alex Johnson is a Senior AI Research Scientist at Meta AI. His research
-  has been published in top conferences like NeurIPS and ICML, with over
-  10,000 citations. Alex is passionate about pushing the boundaries of AI
-  while ensuring ethical development.
+  Yiqian Zhang is an M.S. student in ECE at Georgia Institute of Technology and a Research Assistant at SIAT, Chinese Academy of Sciences, advised by Prof. Ling Liu and Prof. Min Yang. His research centers on Trustworthy AI, with a specific focus on enhancing reasoning capabilities in Large Language Models (LLMs) and ensuring their safety alignment.
 
 affiliations:
-  - name: Meta AI
-    url: https://ai.meta.com/
+  - name: Georgia Institute of Technology
+    url: https://www.gatech.edu/
+  - name: SIAT, Chinese Academy of Sciences
+    url: https://www.siat.ac.cn/
 
 links:
   - icon: at-symbol
-    url: mailto:alex.johnson@example.com
+    url: mailto:yzhang4109@gatech.edu
     label: E-mail Me
-  - icon: brands/x
-    url: https://x.com/example
   - icon: brands/github
-    url: https://github.com/example
+    url: https://github.com/yi-qian-zhang
   - icon: brands/linkedin
-    url: https://www.linkedin.com/in/example/
+    url: https://www.linkedin.com/in/yiqian-zhang-898430281/
   - icon: academicons/google-scholar
-    url: https://scholar.google.com/citations?user=example
-  - icon: academicons/orcid
-    url: https://orcid.org/0000-0002-1825-0097
+    url: https://scholar.google.com/citations?user=kB7F8MAAAAAJ&hl=zh-CN
 
 interests:
-  - Large Language Models
-  - Computer Vision
-  - Reinforcement Learning
-  - AI Ethics
+  - Trustworthy AI
+  - Large Language Model Reasoning
+  - Generative AI Security
+  - Privacy-Preserving Federated Learning
+  - Dialogue Systems
 
 education:
-  - degree: PhD Computer Science
-    institution: Stanford University
-    start: 2015-09-01
-    end: 2019-06-30
+  - degree: M.S. in ECE (Electrical and Computer Engineering)
+    institution: Georgia Institute of Technology
+    start: 2024-08-01
+    end: 2026-05-31
     summary: |
-      Thesis on scaling laws for neural language models. Published 5 papers in NeurIPS and ICML.
-    button:
-      text: Download dissertation
-      url: /resume.pdf
-      icon: hero/arrow-down-tray
-  - degree: MS Computer Science
-    institution: Carnegie Mellon University
-    start: 2013-09-01
-    end: 2015-05-31
-  - degree: BS Computer Science
-    institution: MIT
-    start: 2009-09-01
-    end: 2013-05-31
+      GPA: 4.0/4.0. Advised by Prof. Ling Liu. Research focus on Trustworthy AI and LLM reasoning.
+  - degree: B.Sc. in Computer Science (Dual Degree)
+    institution: Beijing Jiaotong University & Lancaster University
+    start: 2018-08-01
+    end: 2022-06-30
+    summary: |
+      Dual degree program. Advised by Dr. Scott Piao (Lancaster) and Wenjuan Yu (BJTU).
 
 experience:
-  - role: Senior AI Research Scientist
-    org: Meta AI
-    start: 2020-01-01
+  - role: Graduate Teaching Assistant (CS6239)
+    org: Georgia Institute of Technology
+    start: 2026-01-01
+    end: 2026-06-30
     summary: |
-      Leading research on multimodal AI systems. Contributed to Llama 2 and other open-source models.
-    button:
-      text: View portfolio
-      url: /
-      icon: hero/arrow-down-tray
-  - role: AI Research Intern
-    org: OpenAI
-    start: 2019-06-01
-    end: 2019-12-31
+      TA for Enterprise Cybersecurity Management, a core graduate course covering cybersecurity strategy, governance, and risk management (GRC). Graded case studies and exams simulating real-world CISO challenges. Supported modules on NIST Cybersecurity Framework, corporate policy, and security architecture.
+  - role: Software Engineer
+    org: Beijing
+    start: 2022-09-01
+    end: 2024-08-31
     summary: |
-      Worked on GPT-3 scaling. Co-authored paper on prompt engineering.
+      Developed and optimized large-scale systems with a focus on algorithm enhancement and system efficiency. Contributed to real-time data processing pipelines and communication channel optimization. Tech stack: Spring Boot, MyBatis, Redis, Docker, Dubbo.
 
 skills:
   - name: Technical Skills
@@ -89,28 +74,51 @@ skills:
         level: 5
       - label: Machine Learning
         level: 5
-      - label: Cloud Computing
+      - label: Large Language Models
+        level: 5
+      - label: Java / Spring Boot
+        level: 4
+      - label: Distributed Systems
         level: 4
   - name: Research & Communication
     items:
       - label: Academic Writing
         level: 5
-      - label: Conference Presentations
-        level: 4
-      - label: Grant Proposals
+      - label: AI Safety & Alignment
+        level: 5
+      - label: Binary Analysis
         level: 4
 
 languages:
-  - name: English
+  - name: Chinese
     level: 5
     label: Native
-  - name: Spanish
-    level: 4
+  - name: English
+    level: 5
     label: Fluent
 
 awards:
-  - title: Best Paper Award
-    awarder: NeurIPS
-    date: "2022-12-01"
-    summary: Awarded for groundbreaking work on efficient training of large models.
+  - title: Fully Funded Graduate Research Assistantship
+    awarder: Georgia Institute of Technology
+    date: "2025-08-01"
     icon: hero/trophy
+  - title: Level B Merit-Based Scholarship (Top 5%)
+    awarder: Georgia Institute of Technology
+    date: "2024-08-01"
+    icon: hero/academic-cap
+  - title: Outstanding Employee Award (Enterprise-level, Top 10%)
+    awarder: ""
+    date: "2023-12-01"
+    icon: hero/star
+  - title: Third Prize, Beijing College Students "Internet+" Innovation and Entrepreneurship Competition
+    awarder: Beijing
+    date: "2021-12-01"
+    icon: hero/trophy
+  - title: Entrepreneurship Training Program (Municipal-level, Top 25%)
+    awarder: Beijing
+    date: "2021-06-01"
+    icon: hero/light-bulb
+  - title: Innovation Training Program (Municipal-level, Top 15%)
+    awarder: Beijing
+    date: "2021-06-01"
+    icon: hero/light-bulb
